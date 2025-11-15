@@ -1,0 +1,11 @@
+.env
+**.pt
+**__pycache__
+**ipynb_checkpoints
+models/nlp
+test_content
+**.txt
+volume_extra_services
+results
+test.ipynb
+venv
